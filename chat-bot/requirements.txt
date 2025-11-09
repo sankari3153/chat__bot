@@ -1,0 +1,12 @@
+fastapi==0.102.0
+uvicorn==0.23.2
+python-dotenv==1.0.0
+groq==0.31.1
+pinecone==2.2.2
+langchain==1.0.5
+fpdf==1.7.2
+sentence-transformers==2.2.2
+torch>=2.1.0        # Required by sentence-transformers
+transformers>=4.33.0
+scipy>=1.11.1
+numpy>=1.26.0

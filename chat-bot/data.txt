@@ -1,0 +1,8 @@
+LangChain is a Python framework designed to build applications powered by large language models (LLMs). 
+It helps developers connect LLMs with external data sources and tools.
+
+Pinecone is a vector database that stores embeddings for similarity search.
+
+Neon is a cloud-based Postgres database offering high performance and scalability.
+
+FastAPI is a modern Python framework for building APIs quickly and efficiently.
